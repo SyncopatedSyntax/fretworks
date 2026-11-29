@@ -99,7 +99,7 @@ export default function Backup() {
   return (
     <div style={{ background: tokens.bg, color: tokens.text, minHeight: "100vh", fontFamily: "var(--font-body)", WebkitFontSmoothing: "antialiased" }}>
       <TopBar homeHref="/" />
-      <main style={{ maxWidth: "560px", margin: "0 auto", padding: "18px 14px 40px" }}>
+      <main className="fw-zoom" style={{ maxWidth: "560px", margin: "0 auto", padding: "18px 14px 40px" }}>
         <h1 style={{ fontSize: "20px", fontWeight: 900, margin: "0 0 4px", fontFamily: "var(--font-heading)" }}>Backup</h1>
         <p style={{ fontSize: "13px", color: "#999", lineHeight: 1.6, margin: "0 0 16px" }}>
           Every trainer stores its progress on this device. This copies all of it into a private GitHub repo you own, so a cleared browser or a new phone doesn't lose it.

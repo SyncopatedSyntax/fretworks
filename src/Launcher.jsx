@@ -20,7 +20,7 @@ export default function Launcher() {
   return (
     <div style={{ background: tokens.bg, color: tokens.text, minHeight: "100vh", fontFamily: "var(--font-body)", WebkitFontSmoothing: "antialiased" }}>
       <TopBar homeHref="/" />
-      <main className="fw-launcher">
+      <main className="fw-launcher fw-zoom">
         <h1 className="fw-launcher-title">Your toolbox</h1>
         <p className="fw-launcher-sub">Pick a trainer to jump straight in.</p>
         {/* Same line as the drawer: sign in to sync, or who is signed in and when

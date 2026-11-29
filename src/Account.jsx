@@ -276,7 +276,7 @@ export default function Account() {
   return (
     <div style={{ background: tokens.bg, color: tokens.text, minHeight: "100vh", fontFamily: "var(--font-body)", WebkitFontSmoothing: "antialiased" }}>
       <TopBar homeHref="/" />
-      <main style={{ maxWidth: "560px", margin: "0 auto", padding: "18px 14px 40px" }}>
+      <main className="fw-zoom" style={{ maxWidth: "560px", margin: "0 auto", padding: "18px 14px 40px" }}>
         <h1 style={{ fontSize: "20px", fontWeight: 900, margin: "0 0 4px", fontFamily: "var(--font-heading)" }}>Account</h1>
         <p style={{ fontSize: "13px", color: "#999", lineHeight: 1.6, margin: "0 0 16px" }}>
           Sign in to keep your progress in sync across your phone, tablet and computer.
